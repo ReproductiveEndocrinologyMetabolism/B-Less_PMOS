@@ -31,6 +31,7 @@ Author: Gustaw Eriksson
 Date: 07-12-2026  
 Version: 1.0  
 Contact: gustaw.eriksson@ki.se  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25278575.svg)](https://doi.org/10.5281/zenodo.25278575)  
 
 # Introduction
 B-less PMOS is a set of bulk RNA-seq pipelines (DESeq2) for a PMOS-like (formerly PCOS) mouse model on a wild-type (WT) and a B-cell-deficient (KO) background. Female mice were exposed to prenatal androgen (PNA) or vehicle, and the ovaries and uteri were sequenced, which gives four Genotype x Tissue groups: WT_Ovary, KO_Ovary, WT_Uterus and KO_Uterus. One pipeline analyses PNA vs vehicle within one group, and two pipelines compare the groups with each other.
